@@ -17,7 +17,7 @@
 
 <h3>Contact</h3>
 <a href="https://github.com/nhduck"><img src="https://img.shields.io/badge/GitHub_%40nhduck-181717?style=for-the-badge&logo=github&logoColor=white" height="26" alt="GitHub" /></a><br><br>
-<a href="https://www.linkedin.com/in/nhduc9881/"><img src="https://img.shields.io/badge/LinkedIn_%40nhduc9881-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a><br><br>
+<a href="https://www.linkedin.com/in/nhduck/"><img src="https://img.shields.io/badge/LinkedIn_%40nhduck-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a><br><br>
 <a href="mailto:nhduck@gmail.com"><img src="https://img.shields.io/badge/nhduck@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="nhduck@gmail.com" /></a>
 
 </td>
