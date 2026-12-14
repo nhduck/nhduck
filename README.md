@@ -18,9 +18,9 @@
 <td width="35%" valign="middle" align="left">
 
 <h3>Contact</h3>
-<a href="https://github.com/nhduck"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="GitHub" /></a><br><br>
-<a href="https://www.linkedin.com/in/nhduc9881/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="LinkedIn" /></a><br><br>
-<a href="mailto:nhduck@gmail.com"><img src="https://img.shields.io/badge/nhduck@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="nhduck@gmail.com" /></a>
+<a href="https://github.com/nhduck"><img src="https://img.shields.io/badge/GitHub_%40nhduck-181717?style=for-the-badge&logo=github&logoColor=white" height="26" alt="GitHub" /></a><br><br>
+<a href="https://www.linkedin.com/in/nhduc9881/"><img src="https://img.shields.io/badge/LinkedIn_%40nhduc9881-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a><br><br>
+<a href="mailto:nhduck@gmail.com"><img src="https://img.shields.io/badge/nhduck@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="nhduck@gmail.com" /></a>
 
 </td>
 </tr>
@@ -55,16 +55,16 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=nhduck&title=%3E+Projects&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-header?username=nhduck&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" /></picture>
 
-<a href="https://github.com/nhduck/SaiGonRide-Rental-Platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=0&r=SaiGonRide-Rental-Platform&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=0&r=SaiGonRide-Rental-Platform&mode=dark&v=2026-11-11" width="85%" alt="SaiGonRide: bike and e-vehicle rental platform" /></picture></a><br>
+<a href="https://github.com/nhduck/SaiGonRide-Rental-Platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=0&r=SaiGonRide-Rental-Platform&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=0&r=SaiGonRide-Rental-Platform&mode=dark&v=2026-11-11" width="100%" alt="SaiGonRide: bike and e-vehicle rental platform" /></picture></a><br>
 <b>SaiGonRide</b> · <sub>Team · ASP.NET Core 8 · PostgreSQL · Docker</sub><br>Bike &amp; e-vehicle rental for Ho Chi Minh City: QR trip start, per-minute billing, VNPay + PayPal, admin dashboard, Playwright E2E tests.<br><a href="https://saigonride-web.onrender.com">Live demo</a> · <a href="https://youtu.be/EdA1cOv_rfw">Video walkthrough</a>
 
-<a href="https://github.com/nhduck/Note-Management"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=1&r=Note-Management&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=1&r=Note-Management&mode=dark&v=2026-11-11" width="85%" alt="NoteSpace: real-time collaborative notes" /></picture></a><br>
+<a href="https://github.com/nhduck/Note-Management"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=1&r=Note-Management&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=1&r=Note-Management&mode=dark&v=2026-11-11" width="100%" alt="NoteSpace: real-time collaborative notes" /></picture></a><br>
 <b>NoteSpace</b> · <sub>React · Socket.IO · Express · MongoDB</sub><br>Real-time collaborative notes with email sharing, per-note passwords and an offline PWA that syncs when back online.
 
-<a href="https://github.com/nhduck/GMAIL-SMTP-SERVICE"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=2&r=GMAIL-SMTP-SERVICE&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=2&r=GMAIL-SMTP-SERVICE&mode=dark&v=2026-11-11" width="85%" alt="GMAIL-SMTP-SERVICE: email gateway" /></picture></a><br>
+<a href="https://github.com/nhduck/GMAIL-SMTP-SERVICE"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=2&r=GMAIL-SMTP-SERVICE&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=2&r=GMAIL-SMTP-SERVICE&mode=dark&v=2026-11-11" width="100%" alt="GMAIL-SMTP-SERVICE: email gateway" /></picture></a><br>
 <b>GMAIL-SMTP-SERVICE</b> · <sub>Node.js · Gmail SMTP/IMAP · Docker</sub><br>Email gateway for OTP, password reset and approve-by-reply workflows, with retry and dead-letter queue.
 
-<a href="https://github.com/nhduck/WebAssembly"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=3&r=WebAssembly&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=3&r=WebAssembly&mode=dark&v=2026-11-11" width="85%" alt="WebAssembly vs JavaScript benchmark" /></picture></a><br>
+<a href="https://github.com/nhduck/WebAssembly"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=3&r=WebAssembly&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=nhduck&i=3&r=WebAssembly&mode=dark&v=2026-11-11" width="100%" alt="WebAssembly vs JavaScript benchmark" /></picture></a><br>
 <b>WebAssembly</b> · <sub>C++ · Emscripten · Canvas</sub><br>Browser benchmark of C++/WebAssembly vs JavaScript on image filters (grayscale, blur, Sobel edges).
 
 </td>
