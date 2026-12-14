@@ -10,15 +10,25 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top" align="left">
+<td width="65%" valign="middle">
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=nhduck&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/studio-about?username=nhduck&mode=dark&v=2026-11-11" width="100%" alt="About Huynh Duc: Software &amp; Web Dev Student at TDTU | Focused on building functional web apps &amp; modern software solutions" /></picture>
 
-<p>
-<a href="https://github.com/nhduck"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/nhduc9881/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nhduck@gmail.com"><img src="https://img.shields.io/badge/nhduck@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="nhduck@gmail.com" /></a>
-</p>
+</td>
+<td width="35%" valign="middle" align="left">
+
+<h3>Contact</h3>
+<a href="https://github.com/nhduck"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="GitHub" /></a><br><br>
+<a href="https://www.linkedin.com/in/nhduc9881/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="LinkedIn" /></a><br><br>
+<a href="mailto:nhduck@gmail.com"><img src="https://img.shields.io/badge/nhduck@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="nhduck@gmail.com" /></a>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=nhduck&title=%3E+Tech+stack&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-header?username=nhduck&title=%3E+Tech+stack&mode=dark&v=2026-11-11" width="100%" alt="Tech stack" /></picture>
 
