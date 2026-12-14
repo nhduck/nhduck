@@ -6,8 +6,6 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=nhduck&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-room?username=nhduck&mode=dark&v=2026-11-11" width="100%" alt="Huynh Duc's pixel studio" /></picture>
 
-<p align="center"><sub>The window shows the weather in Hồ Chí Minh city right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub></p>
-
 <table width="100%">
 <tr>
 <td width="65%" valign="middle">
